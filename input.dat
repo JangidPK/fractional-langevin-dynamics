@@ -1,0 +1,25 @@
+# Physical parameters
+kBT = 1.0
+k = 0.01
+v = 1.0
+
+alpha_A = 0.8
+gamma_A = 1.0
+
+alpha_P = 0.4
+gamma_P = 1.0
+
+alpha_R = 0.5
+gamma_R = 4.0
+eps = 0.0
+
+# Numerical
+dt = 0.01
+n_steps = 200000
+n_traj = 800
+seed = 123456
+
+run_type = MSD
+
+msd_file = ../data/abp_coupled_msd1.csv
+traj_file = ../data/traj_abp_coupled_msd_case_3_long1.csv
